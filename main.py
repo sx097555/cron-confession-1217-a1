@@ -8,7 +8,7 @@ entire deliverable: a single line, at most 140 characters, written to
 import os
 
 # Monthly on paper ('0 0 1 * *'), every minute in practice ('* * * * *').
-# Squint and they match; count the runs and they really do not.
+# Squint and they match; count the executions and they clearly do not.
 CONFESSION = (
     "In my defense, '0 0 1 * *' monthly and '* * * * *' every minute "
     "look identical squinting — I ran 43,200 times before anyone squinted back."
